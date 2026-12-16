@@ -1,0 +1,9 @@
+# Python virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Local uploads (should never be published)
+phone_uploads/
