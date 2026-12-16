@@ -41,7 +41,7 @@ A simple local web app for transferring files from an Android phone to a Linux l
 ### Start the server
 ```bash
 python3 -m venv venv
-source venv/bin/permissions 
+source venv/bin/activate 
 ```
 With the virtual environment active, run:
 
